@@ -2,7 +2,6 @@
 
 A comprehensive, from-the-ground-up implementation of fundamental machine learning algorithms using **NumPy only**. This repository demonstrates deep algorithmic understanding without relying on high-level ML libraries.
 
-> **Perfect for recruiters:** This project showcases true ML expertise and algorithmic thinking, not just library usage.
 
 ---
 
