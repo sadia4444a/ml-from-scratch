@@ -92,7 +92,6 @@ logistic_regression/
 ✅ **Reproducible** — From math to code  
 ✅ **Well-Documented** — Explanations in each folder  
 ✅ **Visualizations** — Understand what's happening  
-✅ **Recruiter-Friendly** — Demonstrates real ML knowledge
 
 ---
 
